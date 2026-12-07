@@ -25,8 +25,7 @@ if (motionControl) {
   function syncMotionControl() {
     const paused = reducedMotion.matches || document.documentElement.dataset.motion === 'off';
     motionControl.hidden = reducedMotion.matches;
-    motionControl.setAttribute('aria-pressed', String(paused));
-    motionControl.textContent = paused ? 'Motion off' : 'Motion on';
+    motionControl.textContent = paused ? 'Resume motion' : 'Pause motion';
   }
   try {
     if (localStorage.getItem('portfolio-motion') === 'off') document.documentElement.dataset.motion = 'off';
