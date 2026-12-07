@@ -182,3 +182,7 @@ html[data-motion="off"] .project:is(:hover,:focus-within) .case-thumbnail img { 
 
 .case-images-single { grid-template-columns: minmax(0, 1fr); }
 .case-images-single img { width: 100%; height: auto; aspect-ratio: auto; }
+
+@media (max-width: 610px) {
+  #main:has(> .hero) { overflow-x: clip; }
+}
