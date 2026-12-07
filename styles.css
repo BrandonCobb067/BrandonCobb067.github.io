@@ -51,7 +51,7 @@ body {
   box-shadow: 0 32px 85px #050717aa, 0 0 35px #8e84ff25;
   transform: rotate(3deg);
 }
-.portrait img { aspect-ratio: 4/4.35; }
+.portrait img { aspect-ratio: 4/5.25; height: auto; object-position: center 22%; }
 .orbit-field {
   position: absolute;
   inset: -15% -7%;
