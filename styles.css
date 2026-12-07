@@ -186,3 +186,9 @@ html[data-motion="off"] .project:is(:hover,:focus-within) .case-thumbnail img { 
 @media (max-width: 610px) {
   #main:has(> .hero) { overflow-x: clip; }
 }
+
+.motion-control { inline-size: 8.25rem; }
+.motion-control:disabled { visibility: hidden; }
+@media (prefers-reduced-motion: reduce) {
+  .motion-control { display: none; }
+}

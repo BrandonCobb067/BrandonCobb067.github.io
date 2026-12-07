@@ -24,7 +24,7 @@ const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 if (motionControl) {
   function syncMotionControl() {
     const paused = reducedMotion.matches || document.documentElement.dataset.motion === 'off';
-    motionControl.hidden = reducedMotion.matches;
+    motionControl.disabled = reducedMotion.matches;
     motionControl.textContent = paused ? 'Resume motion' : 'Pause motion';
   }
   try {
